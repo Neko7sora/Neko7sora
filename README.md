@@ -5,7 +5,7 @@
 
 <table>
   <tr>
-    <td><img src="https://github-stats-extended.vercel.app/api?username=Neko7sora&count_private=true&rank_icon=percentile&show_icons=true&bg_color=ffffff00&title_color=5094f0&text_color=009a23&icon_color=fb7603&hide_border=true" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=Neko7sora&count_private=true&rank_icon=percentile&hide_rank=true&show_icons=true&bg_color=ffffff00&title_color=5094f0&text_color=009a23&icon_color=fb7603&hide_border=true" /></td>
     <td><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Neko7sora&layout=compact&count_private=true&bg_color=ffffff00&title_color=5094f0&text_color=009a23&icon_color=fb7603&langs_count=10&hide_border=true" /></td>
   </tr>
 </table>
